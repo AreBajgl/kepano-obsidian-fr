@@ -1,0 +1,28 @@
+filters:
+  and:
+  - list(genre).contains(this)
+views:
+- type: table
+  name: Genre
+  order:
+  - file.name
+  - note.évaluation
+  - note.catégories
+  - note.dernière-activité
+  sort:
+  - direction: DESC
+    property: note.évaluation
+  - direction: DESC
+    property: note.dernière-activité
+  columnSize:
+    file.name: 248
+    note.catégories: 170
+properties:
+  note.évaluation:
+    displayName: Évaluation
+  note.catégories:
+    displayName: Catégorie
+  note.dernière-activité:
+    displayName: Dernière activité
+  file.name:
+    displayName: Nom

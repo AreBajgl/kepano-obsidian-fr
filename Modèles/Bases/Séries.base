@@ -1,0 +1,94 @@
+filters:
+  and:
+  - '!file.name.contains("Modèle")'
+  - note["catégories"].contains(link("Séries"))
+properties:
+  file.name:
+    displayName: Nom
+  note.dernière-activité:
+    displayName: Dernière activité
+  note.évaluation:
+    displayName: Évaluation
+  note.année:
+    displayName: Année
+  note.réalisateur:
+    displayName: Réalisateur
+  note.genre:
+    displayName: Genre
+  note.distribution:
+    displayName: Distribution
+views:
+- type: table
+  name: Tout
+  order:
+  - file.name
+  - note.année
+  - note.évaluation
+  - note.dernière-activité
+  - note.réalisateur
+  - genre
+  sort:
+  - direction: DESC
+    property: note.évaluation
+  - direction: ASC
+    property: file.name
+  - direction: ASC
+    property: note.réalisateur
+- type: table
+  name: Favoris
+  filters:
+    and:
+    - note["évaluation"] > 6
+  order:
+  - file.name
+  - note.année
+  - note.évaluation
+  - note.dernière-activité
+  - note.réalisateur
+  - genre
+- type: table
+  name: Derniers visionnages
+  filters:
+    and:
+    - '!note["dernière-activité"].isEmpty()'
+  order:
+  - file.name
+  - note.année
+  - note.évaluation
+  - note.dernière-activité
+  - note.réalisateur
+  - genre
+  sort:
+  - direction: DESC
+    property: note.dernière-activité
+  limit: 20
+- type: table
+  name: Acteur
+  filters:
+    and:
+    - list(note["distribution"]).contains(this)
+  order:
+  - file.name
+  - note.année
+  - note.réalisateur
+  - genre
+- type: table
+  name: Genre
+  filters:
+    and:
+    - list(genre).contains(this)
+  order:
+  - file.name
+  - note.année
+  - note.réalisateur
+  - genre
+- type: table
+  name: Réalisateur
+  filters:
+    and:
+    - list(note["réalisateur"]).contains(this)
+  order:
+  - file.name
+  - note.année
+  - note.distribution
+  - genre

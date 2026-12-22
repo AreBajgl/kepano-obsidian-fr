@@ -1,9 +1,25 @@
-My personal [Obsidian](https://obsidian.md/) vault template. A bottom-up approach to note-taking and organizing things I am interested in. It is in no way dogmatic, just one example of how you can use Obsidian. Take the parts you like and tailor them to your needs.
+# Coffre Obsidian de Kepano — version française
 
-See the article [How I use Obsidian](https://stephango.com/vault) on my site for a detailed explanation of this vault structure.
+Adaptation française du modèle de coffre [Obsidian](https://obsidian.md/) de [Kepano (Steph Ango)](https://github.com/kepano/kepano-obsidian). Cette approche ascendante de la prise de notes et de l’organisation des centres d’intérêt constitue un exemple, à adapter selon ses propres besoins.
 
-## Get started
+L’article original [How I use Obsidian](https://stephango.com/vault) explique en détail la structure du coffre.
 
-1. [Download this vault](https://github.com/kepano/kepano-obsidian/archive/refs/heads/main.zip)
-2. Unzip the .zip file to a folder of your choosing
-3. Open Obsidian and create a new vault pointing to that folder
+## Pour commencer
+
+> Version 1.0 : traduction et vérifications statiques terminées ; tests fonctionnels dans Obsidian déclarés concluants par le mainteneur.
+
+1. [Télécharger le coffre français](https://github.com/AreBajgl/kepano-obsidian-fr/archive/refs/heads/main.zip).
+2. Décompresser l’archive dans le dossier de son choix.
+3. Ouvrir Obsidian (version 1.10 ou ultérieure), puis ouvrir ce dossier comme coffre.
+4. Si nécessaire, activer les modules principaux **Modèles**, **Notes quotidiennes** et **Bases**.
+5. Pour les vues de carte, installer et activer séparément le module communautaire officiel [Maps](https://obsidian.md/help/bases/views/map). Obsidian 1.10 ou ultérieur est requis pour ces vues.
+
+Le [protocole de test](.github/TESTS-OBSIDIAN.md) permet de vérifier rapidement ce coffre.
+
+## Traduction
+
+Le [glossaire](.github/GLOSSAIRE.md) décrit les conventions retenues. Les contenus de Steph Ango inclus dans son dépôt sous licence MIT ont été traduits à partir de ces fichiers, en conservant l’attribution et la source. Il ne s’agit pas d’une traduction officielle de son site.
+
+Les deux textes de tiers (Kevin Kelly et E. M. Forster) sont remplacés dans le coffre français par des résumés originaux et des liens vers leurs sources, sans reproduction de leurs passages. Les noms propres, titres d’œuvres et références sont conservés lorsque nécessaire.
+
+La [licence MIT](LICENSE) du dépôt original est conservée. Elle ne constitue pas une garantie de droits sur les œuvres de tiers. L’illustration de couverture d’*Out of Control* provient du coffre original ; elle est conservée à l’identique à la demande du mainteneur. Ses droits de republication n’ont pas été vérifiés.

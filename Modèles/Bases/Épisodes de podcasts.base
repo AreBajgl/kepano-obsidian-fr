@@ -1,0 +1,54 @@
+filters:
+  and:
+  - note["catégories"].contains(link("Épisodes de podcasts"))
+  - '!file.name.contains("Modèle")'
+properties:
+  file.name:
+    displayName: Podcast
+  note.émission:
+    displayName: Émission
+  note.invités:
+    displayName: Invités
+  note.épisode:
+    displayName: Épisode
+  note.évaluation:
+    displayName: Évaluation
+  note.publication:
+    displayName: Publication
+views:
+- type: table
+  name: Tous les épisodes
+  order:
+  - file.name
+  - note.émission
+  - note.invités
+  - note.épisode
+  - note.évaluation
+  - note.publication
+  sort:
+  - property: note.publication
+    direction: DESC
+- type: table
+  name: Émission
+  filters:
+    and:
+    - list(note["émission"]).contains(this)
+  order:
+  - file.name
+  - note.émission
+  - note.épisode
+  - note.évaluation
+  - note.publication
+  - note.invités
+- type: table
+  name: Invité
+  filters:
+    and:
+    - list(note["invités"]).contains(this)
+  order:
+  - file.name
+  - note.émission
+  - note.invités
+  - note.épisode
+  - note.évaluation
+  - note.publication
